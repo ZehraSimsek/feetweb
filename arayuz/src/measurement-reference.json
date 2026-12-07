@@ -1,0 +1,122 @@
+{
+  "version": "olcum-belgesi-v1",
+  "measurementSource": "ölçümlrt.docx",
+  "caseSource": "chatgpt son konusma.docx",
+  "caseCode": "002",
+  "heading": "Pes Planus ve Pes Cavus için Açı Eşik Değerleri",
+  "columns": [
+    "Açı Adı",
+    "Tanımı",
+    "Normal Aralık",
+    "Pes Planus",
+    "Pes Cavus"
+  ],
+  "measurements": [
+    {
+      "code": "CPA",
+      "name": "Calcaneal Pitch Angle",
+      "definition": "Kalkaneus ile 5.metatars antero inferior ile arasındaki açı",
+      "normal": "18°–30°",
+      "planus": "< 18°\n< 10° (orta/ciddi)",
+      "cavus": "> 30°"
+    },
+    {
+      "code": "T1MA",
+      "name": "Talo-First Metatarsal Angle",
+      "definition": "Talus ile 1. metatarsal ekseni arası",
+      "normal": "≈ 0°",
+      "planus": "< –4°",
+      "cavus": "> +4°"
+    },
+    {
+      "code": "LTCA",
+      "name": "Lateral Talocalcaneal Angle",
+      "definition": "Talus ve kalkaneus eksenleri arası",
+      "normal": "25°–45°",
+      "planus": "> 45°",
+      "cavus": "< 25°"
+    },
+    {
+      "code": "C5MA",
+      "name": "Calcaneal–5th Metatarsal Angle",
+      "definition": "Kalkaneus ve 5. Metatars posteroinferior arası",
+      "normal": "145°–170°",
+      "planus": "> 170°",
+      "cavus": "< 140°"
+    }
+  ],
+  "figures": [
+    {
+      "code": "T1MA",
+      "steps": [
+        "Talusun uzun ekseni ile 1.metatarsın uzun ekseni arasındaki açı",
+        "Talus için konveksitenin kesildiği alt üst nokta ile talusun üst ve alt uzun noktaları arası",
+        "1.metatars için metatars gövdesinde ön üst ve alt ile arka üst ve alt arasındaki noktalar"
+      ],
+      "figures": [
+        {
+          "label": "Normal",
+          "path": "olcum-belgesi/t1ma-normal.png"
+        },
+        {
+          "label": "Pes Planus Örneği",
+          "path": "olcum-belgesi/t1ma-pes-planus.png"
+        }
+      ]
+    },
+    {
+      "code": "CPA",
+      "steps": [
+        "Kalkaneusun en plantar yüzeyinden distal eklem sınırının inferioruna çekilen çizgi ile kalkaneusun plantar yüzeyinden 5.metatars başının inferior yüzeyine uzanan çizgiler arasındaki açı",
+        "Kalkaneus için en ön ve en alt noktası ile en arka ve en alt noktası",
+        "kalkaneusun en arka ve en alt noktası ile 5 .metatars başının en alt noktası"
+      ],
+      "figures": [
+        {
+          "label": "Normal",
+          "path": "olcum-belgesi/cpa-normal.png"
+        },
+        {
+          "label": "Pes Planus Örneği",
+          "path": "olcum-belgesi/cpa-pes-planus.png"
+        }
+      ]
+    },
+    {
+      "code": "LTCA",
+      "steps": [
+        "Talusu ikiye bölen çizgi ile kalkaneusun plantar sınırından çekilen çizginin kesişmesiyle oluşan açıdır. Kalkaneusun plantar sınırından bir çizgi çizilir",
+        "Talus için konveksitenin kesildiği alt üst nokta ile talusun üst ve alt uzun noktaları arası",
+        "Kalkaneus için en ön ve en alt noktası ile en arka ve en alt noktası"
+      ],
+      "figures": [
+        {
+          "label": "Normal",
+          "path": "olcum-belgesi/ltca-normal.png"
+        },
+        {
+          "label": "Pes planus örneği",
+          "path": "olcum-belgesi/ltca-pes-planus.png"
+        }
+      ]
+    },
+    {
+      "code": "C5MA",
+      "steps": [
+        "Kalkaneusun inferior yüzeyine teğet çizilen hat ile beşinci metatarsın tabanı ve başının inferior yüzeyi boyunca çizilen hat arasında oluşan açı",
+        "Kalkaneus için en ön ve en alt noktası ile en arka ve en alt noktası",
+        "5.metatars bazisinin en alt noktası"
+      ],
+      "figures": [
+        {
+          "label": "Normal",
+          "path": "olcum-belgesi/c5ma-normal.png"
+        },
+        {
+          "label": "Pes planus örneği",
+          "path": "olcum-belgesi/c5ma-pes-planus.png"
+        }
+      ]
+    }
+  ]
+}

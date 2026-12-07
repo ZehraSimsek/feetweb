@@ -1,0 +1,23 @@
+.env
+.env.*
+!.env.example
+.local/
+node_modules/
+.npm-cache/
+.venv/
+__pycache__/
+*.pyc
+
+# Yerel vaka kaynakları ve üretilen görüntüler
+/x.jpg
+/kemk/
+/kp/
+/ornek-vaka.sql
+/*.docx
+/*.pdf
+/arayuz/public/ornek/
+/arayuz/public/olcum-belgesi/
+/arayuz/onizleme-*.png
+/arayuz/output/
+*.dcm
+*.dicom

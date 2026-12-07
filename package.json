@@ -1,0 +1,14 @@
+{
+  "name": "ortolab",
+  "private": true,
+  "type": "module",
+  "engines": {"node": ">=22.12"},
+  "scripts": {
+    "setup": "npm --prefix arayuz ci && node scripts/python.mjs setup",
+    "dev": "node scripts/local.mjs",
+    "build": "npm --prefix arayuz run build -- --configLoader native",
+    "start": "node scripts/python.mjs start",
+    "db:migrate": "node scripts/python.mjs migrate",
+    "test": "node scripts/python.mjs test"
+  }
+}
